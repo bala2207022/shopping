@@ -1,0 +1,298 @@
+year,country,region,ai_adoption_percent,revenue_growth_percent,customer_satisfaction,conversion_rate_improvement
+2018,United States,North America,11.28,5.52,16.6,7.58
+2019,United States,North America,16.88,10.55,21.98,11.1
+2020,United States,North America,20.26,12.29,29.02,15.7
+2021,United States,North America,30.94,18.2,37.72,21.39
+2022,United States,North America,39.34,22.82,46.83,27.35
+2023,United States,North America,49.38,29.84,56.36,33.57
+2024,United States,North America,57.75,35.82,66.3,40.07
+2025,United States,North America,67.2,39.22,75.83,46.3
+2026,United States,North America,72.92,42.64,82.04,50.36
+2018,Canada,North America,11.81,6.72,16.31,6.72
+2019,Canada,North America,15.53,9.24,21.56,9.84
+2020,Canada,North America,23.76,13.87,28.43,13.92
+2021,Canada,North America,29.85,18.76,36.91,18.96
+2022,Canada,North America,39.45,24.8,45.8,24.23
+2023,Canada,North America,48.15,30.42,55.09,29.75
+2024,Canada,North America,59.45,35.39,64.78,35.51
+2025,Canada,North America,65.1,40.55,74.08,41.03
+2026,Canada,North America,72.22,46.12,80.13,44.63
+2018,Mexico,North America,8.94,4.69,16.08,6.19
+2019,Mexico,North America,12.3,8.75,21.22,9.06
+2020,Mexico,North America,19.69,12.0,27.95,12.82
+2021,Mexico,North America,24.8,15.83,36.26,17.46
+2022,Mexico,North America,32.87,20.16,44.97,22.33
+2023,Mexico,North America,41.23,24.71,54.07,27.41
+2024,Mexico,North America,48.77,29.29,63.56,32.72
+2025,Mexico,North America,55.76,34.4,72.66,37.8
+2026,Mexico,North America,58.52,36.41,78.6,41.12
+2018,United Kingdom,Europe,10.33,5.39,17.07,7.58
+2019,United Kingdom,Europe,15.62,10.33,22.68,11.1
+2020,United Kingdom,Europe,21.52,13.46,30.01,15.7
+2021,United Kingdom,Europe,28.71,16.68,39.06,21.39
+2022,United Kingdom,Europe,39.48,22.34,48.55,27.34
+2023,United Kingdom,Europe,49.08,27.5,58.47,33.57
+2024,United Kingdom,Europe,57.14,31.41,68.82,40.06
+2025,United Kingdom,Europe,67.54,36.64,78.74,46.29
+2026,United Kingdom,Europe,70.81,38.93,85.2,50.35
+2018,Germany,Europe,9.56,6.83,17.05,7.33
+2019,Germany,Europe,15.79,9.96,22.65,10.73
+2020,Germany,Europe,21.58,13.27,29.96,15.18
+2021,Germany,Europe,30.84,17.55,39.0,20.68
+2022,Germany,Europe,39.02,22.17,48.47,26.43
+2023,Germany,Europe,46.8,27.64,58.37,32.45
+2024,Germany,Europe,54.94,33.94,68.7,38.73
+2025,Germany,Europe,64.57,38.66,78.6,44.75
+2026,Germany,Europe,71.43,42.49,85.05,48.68
+2018,France,Europe,10.83,5.48,16.62,6.41
+2019,France,Europe,14.18,8.09,22.01,9.39
+2020,France,Europe,18.76,10.12,29.07,13.28
+2021,France,Europe,26.72,14.75,37.78,18.09
+2022,France,Europe,36.67,19.23,46.91,23.13
+2023,France,Europe,43.98,26.02,56.45,28.39
+2024,France,Europe,52.61,30.24,66.41,33.89
+2025,France,Europe,60.15,33.88,75.96,39.16
+2026,France,Europe,65.51,36.74,82.18,42.59
+2018,Sweden,Europe,11.95,5.11,16.86,7.25
+2019,Sweden,Europe,16.54,10.25,22.37,10.61
+2020,Sweden,Europe,21.95,12.72,29.57,15.01
+2021,Sweden,Europe,30.96,18.77,38.46,20.45
+2022,Sweden,Europe,39.75,24.69,47.78,26.15
+2023,Sweden,Europe,50.38,30.05,57.52,32.1
+2024,Sweden,Europe,56.61,36.33,67.69,38.31
+2025,Sweden,Europe,67.09,43.13,77.43,44.27
+2026,Sweden,Europe,73.69,45.79,83.78,48.15
+2018,Netherlands,Europe,12.89,5.05,17.25,7.37
+2019,Netherlands,Europe,15.54,8.2,22.94,10.8
+2020,Netherlands,Europe,22.6,11.54,30.38,15.28
+2021,Netherlands,Europe,32.18,17.37,39.57,20.81
+2022,Netherlands,Europe,38.4,21.48,49.2,26.6
+2023,Netherlands,Europe,49.68,28.45,59.26,32.66
+2024,Netherlands,Europe,61.25,35.87,69.76,38.98
+2025,Netherlands,Europe,68.49,37.09,79.83,45.04
+2026,Netherlands,Europe,71.4,41.69,86.39,48.99
+2018,Spain,Europe,9.85,5.77,16.74,7.45
+2019,Spain,Europe,15.11,8.92,22.19,10.9
+2020,Spain,Europe,23.7,12.97,29.31,15.42
+2021,Spain,Europe,30.34,16.42,38.12,21.01
+2022,Spain,Europe,37.03,21.83,47.34,26.86
+2023,Spain,Europe,47.86,29.17,56.98,32.97
+2024,Spain,Europe,57.36,33.69,67.04,39.36
+2025,Spain,Europe,65.49,36.6,76.68,45.47
+2026,Spain,Europe,70.73,40.37,82.97,49.46
+2018,Italy,Europe,12.62,5.33,16.64,6.96
+2019,Italy,Europe,15.75,8.11,22.05,10.19
+2020,Italy,Europe,21.97,13.13,29.12,14.41
+2021,Italy,Europe,28.22,17.32,37.85,19.63
+2022,Italy,Europe,35.53,22.64,47.0,25.09
+2023,Italy,Europe,44.04,26.02,56.56,30.81
+2024,Italy,Europe,51.68,32.69,66.54,36.77
+2025,Italy,Europe,63.38,37.73,76.1,42.48
+2026,Italy,Europe,66.74,41.16,82.34,46.21
+2018,Poland,Europe,11.44,7.07,16.36,6.48
+2019,Poland,Europe,13.96,11.14,21.64,9.49
+2020,Poland,Europe,20.97,15.73,28.54,13.43
+2021,Poland,Europe,28.08,18.11,37.06,18.29
+2022,Poland,Europe,33.97,26.37,45.99,23.39
+2023,Poland,Europe,45.8,30.17,55.32,28.71
+2024,Poland,Europe,51.73,37.69,65.06,34.27
+2025,Poland,Europe,58.97,40.96,74.39,39.6
+2026,Poland,Europe,66.36,45.14,80.48,43.07
+2018,Norway,Europe,11.43,6.17,17.22,8.04
+2019,Norway,Europe,17.15,10.68,22.89,11.77
+2020,Norway,Europe,23.8,13.76,30.3,16.65
+2021,Norway,Europe,29.81,17.82,39.46,22.68
+2022,Norway,Europe,40.24,21.62,49.06,29.0
+2023,Norway,Europe,49.59,27.71,59.1,35.6
+2024,Norway,Europe,61.55,32.14,69.56,42.49
+2025,Norway,Europe,69.88,38.18,79.6,49.09
+2026,Norway,Europe,75.58,43.06,86.14,53.4
+2018,Denmark,Europe,12.12,8.01,16.87,7.33
+2019,Denmark,Europe,16.62,9.07,22.37,10.73
+2020,Denmark,Europe,23.51,14.06,29.58,15.18
+2021,Denmark,Europe,32.6,17.74,38.48,20.68
+2022,Denmark,Europe,41.51,24.29,47.8,26.44
+2023,Denmark,Europe,53.85,31.42,57.54,32.46
+2024,Denmark,Europe,59.65,34.97,67.72,38.74
+2025,Denmark,Europe,68.34,40.15,77.46,44.76
+2026,Denmark,Europe,76.63,45.52,83.82,48.69
+2018,China,Asia-Pacific,9.2,5.63,16.73,7.0
+2019,China,Asia-Pacific,12.18,9.04,22.18,10.26
+2020,China,Asia-Pacific,19.6,12.5,29.3,14.51
+2021,China,Asia-Pacific,27.38,17.65,38.1,19.76
+2022,China,Asia-Pacific,34.25,21.21,47.31,25.27
+2023,China,Asia-Pacific,47.19,26.56,56.95,31.02
+2024,China,Asia-Pacific,51.96,35.07,67.0,37.02
+2025,China,Asia-Pacific,65.04,37.23,76.64,42.78
+2026,China,Asia-Pacific,66.51,42.11,82.92,46.53
+2018,Japan,Asia-Pacific,11.65,4.44,16.41,6.54
+2019,Japan,Asia-Pacific,13.72,8.73,21.7,9.58
+2020,Japan,Asia-Pacific,20.35,10.87,28.63,13.55
+2021,Japan,Asia-Pacific,26.84,13.94,37.18,18.45
+2022,Japan,Asia-Pacific,34.24,19.31,46.15,23.59
+2023,Japan,Asia-Pacific,42.67,23.48,55.52,28.96
+2024,Japan,Asia-Pacific,51.16,29.71,65.3,34.57
+2025,Japan,Asia-Pacific,58.64,33.5,74.67,39.94
+2026,Japan,Asia-Pacific,63.64,36.06,80.78,43.44
+2018,South Korea,Asia-Pacific,10.22,6.93,17.15,7.49
+2019,South Korea,Asia-Pacific,16.12,11.78,22.79,10.96
+2020,South Korea,Asia-Pacific,24.85,14.09,30.16,15.51
+2021,South Korea,Asia-Pacific,30.36,17.55,39.27,21.13
+2022,South Korea,Asia-Pacific,41.42,24.13,48.81,27.01
+2023,South Korea,Asia-Pacific,49.67,27.56,58.79,33.16
+2024,South Korea,Asia-Pacific,59.71,35.43,69.2,39.58
+2025,South Korea,Asia-Pacific,66.37,39.93,79.18,45.73
+2026,South Korea,Asia-Pacific,73.96,44.0,85.69,49.74
+2018,India,Asia-Pacific,6.73,4.64,15.42,5.11
+2019,India,Asia-Pacific,10.07,7.1,20.25,7.48
+2020,India,Asia-Pacific,16.43,7.26,26.58,10.58
+2021,India,Asia-Pacific,19.7,13.56,34.39,14.42
+2022,India,Asia-Pacific,25.9,16.73,42.58,18.43
+2023,India,Asia-Pacific,29.25,21.33,51.13,22.63
+2024,India,Asia-Pacific,39.5,23.53,60.06,27.01
+2025,India,Asia-Pacific,44.28,28.63,68.62,31.2
+2026,India,Asia-Pacific,46.97,30.45,74.2,33.94
+2018,Australia,Asia-Pacific,10.61,8.07,16.53,7.24
+2019,Australia,Asia-Pacific,16.83,11.64,21.89,10.6
+2020,Australia,Asia-Pacific,24.23,14.46,28.89,15.0
+2021,Australia,Asia-Pacific,33.17,19.53,37.54,20.43
+2022,Australia,Asia-Pacific,40.73,24.11,46.6,26.12
+2023,Australia,Asia-Pacific,48.87,29.27,56.08,32.07
+2024,Australia,Asia-Pacific,59.42,34.59,65.96,38.28
+2025,Australia,Asia-Pacific,68.22,41.13,75.43,44.23
+2026,Australia,Asia-Pacific,74.59,45.7,81.61,48.11
+2018,Singapore,Asia-Pacific,13.07,6.93,16.69,7.18
+2019,Singapore,Asia-Pacific,14.06,9.02,22.12,10.52
+2020,Singapore,Asia-Pacific,21.15,12.33,29.22,14.88
+2021,Singapore,Asia-Pacific,32.54,18.14,37.99,20.27
+2022,Singapore,Asia-Pacific,38.44,21.36,47.17,25.91
+2023,Singapore,Asia-Pacific,48.27,26.26,56.78,31.81
+2024,Singapore,Asia-Pacific,56.76,33.1,66.8,37.97
+2025,Singapore,Asia-Pacific,67.89,38.5,76.4,43.87
+2026,Singapore,Asia-Pacific,69.59,41.51,82.66,47.72
+2018,Indonesia,Asia-Pacific,7.65,5.78,15.37,5.66
+2019,Indonesia,Asia-Pacific,13.02,5.79,20.18,8.28
+2020,Indonesia,Asia-Pacific,14.96,11.7,26.47,11.72
+2021,Indonesia,Asia-Pacific,19.45,16.6,34.25,15.96
+2022,Indonesia,Asia-Pacific,27.73,20.19,42.4,20.4
+2023,Indonesia,Asia-Pacific,32.82,24.56,50.91,25.05
+2024,Indonesia,Asia-Pacific,41.27,28.58,59.8,29.89
+2025,Indonesia,Asia-Pacific,46.49,33.02,68.31,34.54
+2026,Indonesia,Asia-Pacific,49.22,35.47,73.87,37.57
+2018,Vietnam,Asia-Pacific,8.74,5.02,16.02,6.17
+2019,Vietnam,Asia-Pacific,14.27,5.73,21.13,9.03
+2020,Vietnam,Asia-Pacific,18.34,11.08,27.82,12.78
+2021,Vietnam,Asia-Pacific,24.29,12.25,36.09,17.4
+2022,Vietnam,Asia-Pacific,32.43,17.56,44.74,22.25
+2023,Vietnam,Asia-Pacific,39.53,21.85,53.79,27.31
+2024,Vietnam,Asia-Pacific,48.2,25.33,63.24,32.6
+2025,Vietnam,Asia-Pacific,55.16,30.63,72.29,37.67
+2026,Vietnam,Asia-Pacific,59.03,28.78,78.19,40.97
+2018,Thailand,Asia-Pacific,11.77,5.68,16.63,6.96
+2019,Thailand,Asia-Pacific,14.54,10.29,22.03,10.19
+2020,Thailand,Asia-Pacific,18.46,11.46,29.1,14.41
+2021,Thailand,Asia-Pacific,25.85,16.52,37.82,19.63
+2022,Thailand,Asia-Pacific,36.03,22.66,46.96,25.09
+2023,Thailand,Asia-Pacific,43.92,25.76,56.52,30.81
+2024,Thailand,Asia-Pacific,49.25,32.49,66.49,36.77
+2025,Thailand,Asia-Pacific,59.54,37.93,76.04,42.48
+2026,Thailand,Asia-Pacific,66.22,40.9,82.27,46.21
+2018,New Zealand,Asia-Pacific,11.55,6.35,16.64,7.46
+2019,New Zealand,Asia-Pacific,16.21,8.26,22.04,10.92
+2020,New Zealand,Asia-Pacific,21.82,12.89,29.11,15.44
+2021,New Zealand,Asia-Pacific,30.99,16.89,37.84,21.04
+2022,New Zealand,Asia-Pacific,38.99,21.83,46.98,26.9
+2023,New Zealand,Asia-Pacific,46.96,27.96,56.54,33.02
+2024,New Zealand,Asia-Pacific,53.82,31.08,66.52,39.41
+2025,New Zealand,Asia-Pacific,63.17,35.07,76.08,45.54
+2026,New Zealand,Asia-Pacific,69.84,41.44,82.31,49.53
+2018,UAE,Middle East & Africa,11.08,6.8,16.73,7.18
+2019,UAE,Middle East & Africa,18.03,11.0,22.18,10.51
+2020,UAE,Middle East & Africa,23.58,15.04,29.3,14.87
+2021,UAE,Middle East & Africa,32.33,17.8,38.1,20.26
+2022,UAE,Middle East & Africa,40.48,22.35,47.32,25.9
+2023,UAE,Middle East & Africa,49.51,28.9,56.96,31.79
+2024,UAE,Middle East & Africa,61.33,36.64,67.02,37.95
+2025,UAE,Middle East & Africa,68.09,40.73,76.66,43.84
+2026,UAE,Middle East & Africa,74.62,44.35,82.94,47.69
+2018,Saudi Arabia,Middle East & Africa,11.17,4.4,17.15,7.61
+2019,Saudi Arabia,Middle East & Africa,17.71,8.52,22.79,11.14
+2020,Saudi Arabia,Middle East & Africa,22.83,11.83,30.16,15.75
+2021,Saudi Arabia,Middle East & Africa,31.18,18.0,39.27,21.46
+2022,Saudi Arabia,Middle East & Africa,40.65,22.8,48.81,27.43
+2023,Saudi Arabia,Middle East & Africa,50.61,28.91,58.79,33.68
+2024,Saudi Arabia,Middle East & Africa,59.48,31.45,69.2,40.2
+2025,Saudi Arabia,Middle East & Africa,70.48,37.71,79.18,46.45
+2026,Saudi Arabia,Middle East & Africa,76.61,41.76,85.69,50.52
+2018,South Africa,Middle East & Africa,8.14,5.73,15.76,5.79
+2019,South Africa,Middle East & Africa,14.49,9.95,20.75,8.48
+2020,South Africa,Middle East & Africa,17.27,11.3,27.28,12.0
+2021,South Africa,Middle East & Africa,24.7,14.33,35.35,16.34
+2022,South Africa,Middle East & Africa,30.33,19.38,43.8,20.89
+2023,South Africa,Middle East & Africa,37.12,22.99,52.63,25.65
+2024,South Africa,Middle East & Africa,41.94,26.36,61.85,30.61
+2025,South Africa,Middle East & Africa,49.32,32.39,70.69,35.37
+2026,South Africa,Middle East & Africa,54.76,37.67,76.45,38.47
+2018,Nigeria,Middle East & Africa,5.0,3.0,13.91,2.96
+2019,Nigeria,Middle East & Africa,5.38,3.69,18.05,4.33
+2020,Nigeria,Middle East & Africa,6.67,5.98,23.46,6.12
+2021,Nigeria,Middle East & Africa,10.3,7.55,30.15,8.34
+2022,Nigeria,Middle East & Africa,13.49,8.95,37.15,10.66
+2023,Nigeria,Middle East & Africa,15.01,14.98,44.48,13.09
+2024,Nigeria,Middle East & Africa,18.17,16.22,52.12,15.63
+2025,Nigeria,Middle East & Africa,20.8,17.66,59.44,18.06
+2026,Nigeria,Middle East & Africa,22.43,18.41,64.21,19.64
+2018,Egypt,Middle East & Africa,6.76,4.88,15.54,5.23
+2019,Egypt,Middle East & Africa,10.24,7.19,20.44,7.65
+2020,Egypt,Middle East & Africa,17.24,9.59,26.84,10.82
+2021,Egypt,Middle East & Africa,21.36,13.02,34.74,14.74
+2022,Egypt,Middle East & Africa,27.38,17.0,43.03,18.85
+2023,Egypt,Middle East & Africa,31.88,19.39,51.69,23.14
+2024,Egypt,Middle East & Africa,38.28,22.05,60.72,27.62
+2025,Egypt,Middle East & Africa,48.62,28.1,69.38,31.91
+2026,Egypt,Middle East & Africa,50.25,28.09,75.03,34.71
+2018,Kenya,Middle East & Africa,5.0,3.0,13.89,2.26
+2019,Kenya,Middle East & Africa,7.01,3.0,18.02,3.31
+2020,Kenya,Middle East & Africa,5.14,3.93,23.42,4.68
+2021,Kenya,Middle East & Africa,6.04,4.42,30.09,6.37
+2022,Kenya,Middle East & Africa,10.24,5.94,37.08,8.15
+2023,Kenya,Middle East & Africa,13.37,7.74,44.38,10.0
+2024,Kenya,Middle East & Africa,15.63,8.14,52.0,11.94
+2025,Kenya,Middle East & Africa,18.2,11.83,59.31,13.79
+2026,Kenya,Middle East & Africa,17.47,10.21,64.07,15.0
+2018,Brazil,Latin America,10.76,5.33,16.31,6.41
+2019,Brazil,Latin America,15.09,7.64,21.56,9.39
+2020,Brazil,Latin America,20.71,11.56,28.43,13.29
+2021,Brazil,Latin America,26.14,17.14,36.92,18.1
+2022,Brazil,Latin America,32.59,18.97,45.8,23.14
+2023,Brazil,Latin America,40.01,24.89,55.1,28.41
+2024,Brazil,Latin America,46.52,29.81,64.79,33.9
+2025,Brazil,Latin America,55.27,34.85,74.08,39.17
+2026,Brazil,Latin America,57.95,35.87,80.14,42.61
+2018,Argentina,Latin America,7.83,5.35,16.43,6.51
+2019,Argentina,Latin America,14.73,8.87,21.74,9.53
+2020,Argentina,Latin America,20.12,12.64,28.68,13.48
+2021,Argentina,Latin America,28.06,16.43,37.26,18.36
+2022,Argentina,Latin America,36.41,22.95,46.24,23.47
+2023,Argentina,Latin America,44.12,27.92,55.64,28.82
+2024,Argentina,Latin America,52.47,34.7,65.44,34.4
+2025,Argentina,Latin America,60.1,37.43,74.83,39.74
+2026,Argentina,Latin America,64.59,40.02,80.95,43.23
+2018,Colombia,Latin America,6.98,4.23,15.51,5.29
+2019,Colombia,Latin America,12.32,7.84,20.38,7.75
+2020,Colombia,Latin America,17.61,9.85,26.76,10.96
+2021,Colombia,Latin America,24.99,15.19,34.64,14.93
+2022,Colombia,Latin America,30.37,17.83,42.9,19.09
+2023,Colombia,Latin America,38.18,22.87,51.52,23.44
+2024,Colombia,Latin America,43.05,27.01,60.53,27.98
+2025,Colombia,Latin America,52.06,30.39,69.16,32.32
+2026,Colombia,Latin America,56.52,32.58,74.79,35.16
+2018,Chile,Latin America,12.22,6.92,16.5,7.27
+2019,Chile,Latin America,15.24,8.67,21.83,10.65
+2020,Chile,Latin America,19.1,10.6,28.81,15.06
+2021,Chile,Latin America,29.6,14.94,37.44,20.52
+2022,Chile,Latin America,39.15,22.47,46.47,26.23
+2023,Chile,Latin America,45.6,24.3,55.91,32.21
+2024,Chile,Latin America,56.4,31.61,65.77,38.44
+2025,Chile,Latin America,63.37,34.91,75.21,44.41
+2026,Chile,Latin America,72.71,36.05,81.37,48.31
